@@ -1,0 +1,15 @@
+0.7
+2020.2
+May  7 2023
+15:24:31
+C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/spi_clk_div.v,1797222548,verilog,,C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/spi_cs_ctrl.v,,spi_clk_div,,,,,,,,
+C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/spi_cs_ctrl.v,1797222548,verilog,,C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/spi_fsm.v,,spi_cs_ctrl,,,,,,,,
+C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/spi_fsm.v,1797222548,verilog,,C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/spi_master.v,,spi_fsm,,,,,,,,
+C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/spi_master.v,1797222548,verilog,,C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/spi_shift_reg.v,,spi_master,,,,,,,,
+C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/spi_shift_reg.v,1797222548,verilog,,C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/tb_spi_master.v,,spi_shift_reg,,,,,,,,
+C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/tb_spi_clk_div.v,1797234463,verilog,,,,tb_spi_clk_div,,,,,,,,
+C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/tb_spi_cs_ctrl.v,1797222595,verilog,,,,tb_spi_cs_ctrl,,,,,,,,
+C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/tb_spi_fsm.v,1797235458,verilog,,,,tb_spi_fsm,,,,,,,,
+C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/tb_spi_master.v,1797222656,verilog,,,,tb_spi_master,,,,,,,,
+C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/tb_spi_shift_reg.v,1797235085,verilog,,,,tb_spi_shift_reg,,,,,,,,
+C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/spi_p1/spi_p1.sim/sim_1/behav/xsim/glbl.v,1683266558,verilog,,,,glbl,,,,,,,,

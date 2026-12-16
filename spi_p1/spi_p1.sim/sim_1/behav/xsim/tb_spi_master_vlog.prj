@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../Modules/spi_clk_div.v" \
+"../../../../../Modules/spi_cs_ctrl.v" \
+"../../../../../Modules/spi_fsm.v" \
+"../../../../../Modules/spi_master.v" \
+"../../../../../Modules/spi_shift_reg.v" \
+"../../../../../Modules/tb_spi_master.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,13 @@
+Time resolution is 1 ps
+==== tb_spi_master ====
+Test 1: reset
+Test 2/3: tx 0xA5C3, slave returns 0x1940
+[2140000] transfer: mosi->slave=0xa5c3 (exp 0xa5c3), rx_data=0x1940 (exp 0x1940)
+        ADC result = (rx_data >> 5) & 0xFF = 0x00ca (202)
+Test 4: start while busy is ignored
+Test 5: back-to-back transfers with idle gap
+[8280000] transfer: mosi->slave=0x1234 (exp 0x1234), rx_data=0x0f0f (exp 0x0f0f)
+[10460000] transfer: mosi->slave=0xfedc (exp 0xfedc), rx_data=0xa0a0 (exp 0xa0a0)
+Test 6: spi_en = 0 blocks start
+==== tb_spi_master PASSED ====
+$finish called at time : 12660 ns : File "C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/tb_spi_master.v" Line 258

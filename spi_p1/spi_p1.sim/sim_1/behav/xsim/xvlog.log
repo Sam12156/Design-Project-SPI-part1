@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/spi_master.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module spi_master
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/pog12/Documents/school/520/Design_Project_SPI/spi_part 1/Modules/tb_spi_master.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_spi_master
