@@ -121,6 +121,8 @@ module tb_spi_master;
         end
     endtask
 
+    reg [15:0] rx_at_done;   // rx_data sampled while done is high
+
     task wait_done;
         integer timeout;
         begin
@@ -130,7 +132,8 @@ module tb_spi_master;
                 timeout = timeout + 1;
             end
             check(timeout < 5000, "timeout waiting for done");
-            @(negedge sys_clk);   // rx_data is valid after the done pulse
+            rx_at_done = rx_data; // rx_data must already be valid while done is high
+            @(negedge sys_clk);
         end
     endtask
 
@@ -148,6 +151,7 @@ module tb_spi_master;
             check(slave_rises == 16 && slave_falls == 16, "SCLK edge count != 16");
             check(slave_rx == tx, "slave did not receive tx_data on mosi");
             check(rx_data == slave_frame, "rx_data does not match slave frame");
+            check(rx_at_done == slave_frame, "rx_data not valid while done was high");
             check(!busy && cs_n && sclk, "bus not idle after transfer");
             $display("[%0t] transfer: mosi->slave=0x%h (exp 0x%h), rx_data=0x%h (exp 0x%h)",
                      $time, slave_rx, tx, rx_data, slave_frame);

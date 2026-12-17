@@ -97,6 +97,7 @@ module tb_spi_fsm;
             if (latch_rx && prev_latch)     begin $display("[%0t] ERROR: latch_rx wider than 1 cycle", $time);    errors = errors + 1; end
             if (deassert_cs && prev_deassert) begin $display("[%0t] ERROR: deassert_cs wider than 1 cycle", $time); errors = errors + 1; end
             if (done && prev_done)          begin $display("[%0t] ERROR: done wider than 1 cycle", $time);        errors = errors + 1; end
+            if (done && !prev_latch)        begin $display("[%0t] ERROR: latch_rx not high the cycle before done", $time); errors = errors + 1; end
             if (!busy && !sclk)             begin $display("[%0t] ERROR: sclk low while not busy", $time);        errors = errors + 1; end
         end
         prev_load = load; prev_assert = assert_cs; prev_latch = latch_rx;
@@ -135,7 +136,7 @@ module tb_spi_fsm;
     task check_done_phase;
         begin
             check(dut.state == S_DONE, "FSM not in DONE when done = 1");
-            check(latch_rx,     "latch_rx not high in DONE");
+            check(!latch_rx,    "latch_rx still high in DONE (should precede done)");
             check(deassert_cs,  "deassert_cs not high in DONE");
             check(busy,         "busy not high in DONE");
             check(sclk == 1'b1, "sclk not 1 in DONE");
